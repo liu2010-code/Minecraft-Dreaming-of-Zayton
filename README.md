@@ -1,25 +1,45 @@
+# 🌸 Dreaming of visiting coral trees
 
-Installation information
-=======
+**刺桐梦境 · 东方修仙冒险模组**
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+一款基于 Minecraft 1.21.1 NeoForge 开发的东方奇幻模组，以泉州历史文化为灵感，将现实古迹与东方修仙幻想融入 Minecraft 世界。
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+## ✨ 项目特色
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+- **文化遗迹探索**：还原泉州关帝庙、开元寺、清净寺、草庵等特色建筑。
+- **全新异世界**：探索充满东方幻想色彩的修仙世界。
+- **境界修炼体系**：从凝气期到羽化期，体验完整的修炼成长之旅。
+- **自由功法搭配**：不设灵根限制，自由选择修炼方向。
+- **御剑飞行**：御剑遨游天地，体验仙侠世界。
+- **法宝与宗门**：探索宗门秘境，收集法宝，寻找属于自己的修仙之道。
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+## 🛠️ 技术信息
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+| 项目         | 信息                             |
+| ---------- | ------------------------------ |
+| Minecraft  | 1.21.1                         |
+| Mod Loader | NeoForge                       |
+| Mod ID     | `dreamingofvisitingcoraltrees` |
+| 开发状态       | 持续开发中                          |
+
+## 📌 开发计划
+
+项目将分阶段推进：
+
+- [ ] 第一阶段：主世界遗迹与探索系统
+- [ ] 第二阶段：异世界与基础修仙体系
+- [ ] 第三阶段：宗门、法宝与储物系统
+- [ ] 第四阶段：战斗平衡与内容扩展
+
+## 🔗 可选兼容
+
+- Curios API：饰品系统联动
+- Jade：信息显示联动
+
+以上均为可选兼容，不是模组运行的必要前置。
+
+## 💫 项目愿景
+
+让泉州千年文化在方块世界中焕发新的生命力，让东方修仙幻想成为一场可以亲自体验的梦境。
+
+**Dreaming of visiting coral trees — A dream beyond the ordinary world.**
